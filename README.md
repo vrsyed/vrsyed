@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Syed Rayan Ahmed — Software Developer, Data Analytics and AI/ML" width="100%" />
+</p>
+
 # Hi, I'm Syed Rayan Ahmed 👋
 
 ### Software Developer | Data Analytics | AI/ML & Cybersecurity
