@@ -69,7 +69,7 @@ A team project that analyzes network traffic features and classifies activity as
 ## 🌐 Connect With Me
 
 - **LinkedIn:** [Syed Rayan Ahmed](https://www.linkedin.com/in/syed-rayan-ahmed-1429a92a2/)
-- **Portfolio:** [syedportfolio.lovable.app](https://syedportfolio.lovable.app)
+- **Portfolio:** [Syed Rayan — Portfolio & CV](https://syedrayan-cv.netlify.app/)
 - **GitHub:** [@vrsyed](https://github.com/vrsyed)
 
 ---
